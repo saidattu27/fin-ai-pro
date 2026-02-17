@@ -1,0 +1,110 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+}
+
+.headerActions {
+    display: flex;
+    gap: 16px;
+}
+
+.filterBtn {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--glass-border);
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 14px;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th {
+    text-align: left;
+    padding: 20px 24px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.table td {
+    padding: 20px 24px;
+    font-size: 14px;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.row:hover {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.entityName {
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.entityId {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.statusBadge {
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+.statusBadge.paid {
+    color: var(--accent-emerald);
+    background: rgba(16, 185, 129, 0.1);
+}
+
+.statusBadge.pending {
+    color: var(--accent-primary);
+    background: rgba(99, 102, 241, 0.1);
+}
+
+.statusBadge.overdue {
+    color: var(--accent-rose);
+    background: rgba(244, 63, 94, 0.1);
+}
+
+.amount {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.iconBtn {
+    color: var(--text-muted);
+    transition: all 0.2s;
+}
+
+.iconBtn:hover {
+    color: #fff;
+    transform: scale(1.1);
+}
+
+.iconBtn.delete:hover {
+    color: var(--accent-rose);
+}

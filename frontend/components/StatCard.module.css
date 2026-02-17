@@ -1,0 +1,61 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.title {
+    color: #94a3b8;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.value {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--foreground);
+    letter-spacing: -0.02em;
+}
+
+.icon {
+    padding: 8px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    color: #94a3b8;
+}
+
+.icon.income {
+    color: #10b981;
+    background: rgba(16, 185, 129, 0.1);
+}
+
+.icon.expense {
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.1);
+}
+
+.indicator {
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+.indicator.income {
+    color: #10b981;
+}
+
+.indicator.expense {
+    color: #ef4444;
+}
+
+.indicator:not(.income):not(.expense) {
+    color: #64748b;
+}
